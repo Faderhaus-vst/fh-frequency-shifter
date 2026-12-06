@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#ff9a3c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Frequency Shifter: Spektrallinien, die gemeinsam nach rechts wandern -->
+    <path d="M76 176 V96"/>
+    <path d="M116 176 V120"/>
+    <path d="M156 176 V136"/>
+    <path d="M64 72 H188"/>
+    <path d="M174 58 L188 72 L174 86"/>
+  </g>
+</svg>
