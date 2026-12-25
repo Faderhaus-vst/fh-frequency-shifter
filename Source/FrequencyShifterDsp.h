@@ -13,7 +13,7 @@ class FrequencyShifterDsp
 public:
     struct Settings
     {
-        float shiftHz = 0.0f;     // -2000..2000 Hz (Standard 0 wie kHs: unverstimmt)
+        float shiftHz = 0.0f;     // -2000..2000 Hz (Standard 0 wie die Referenz: unverstimmt)
         float spread = 0.0f;      // 0..1
         float mix = 1.0f;         // 0..1
     };

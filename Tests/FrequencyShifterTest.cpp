@@ -129,7 +129,7 @@ int main()
         r.check (peak (quiet) < 1.0e-6f, "Stille bleibt still");
     }
 
-    // Standardwerte wie kHs: Shift 0 Hz -> nicht verstimmt, Pegel gleich (1 kHz bei -18 dBFS)
+    // Standardwerte wie die Referenz: Shift 0 Hz -> nicht verstimmt, Pegel gleich (1 kHz bei -18 dBFS)
     {
         FrequencyShifterDsp::Settings s;
         auto dsp = make (s);
@@ -138,7 +138,7 @@ int main()
         const float level = rmsDb (x, 24000, 48000) + 21.0103f;
         const float atTone = toDb (magnitudeAt (x, 1000.0, sr, 0, 24000, 48000) / juce::Decibels::decibelsToGain (-18.0f));
         r.check (s.shiftHz == 0.0f && std::abs (level) < 0.1f && std::abs (atTone) < 0.1f,
-                 "Standardwerte: Shift 0 Hz, 1 kHz bleibt 1 kHz, Pegel " + fmt (level, 2) + " dB (kHs 0,0 dB)");
+                 "Standardwerte: Shift 0 Hz, 1 kHz bleibt 1 kHz, Pegel " + fmt (level, 2) + " dB (Referenz 0,0 dB)");
     }
 
     return r.finish();
